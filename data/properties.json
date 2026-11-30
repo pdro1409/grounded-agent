@@ -1,0 +1,57 @@
+[
+  {
+    "code": "AP0101",
+    "type": "apartment",
+    "neighborhood": "Riverside",
+    "bedrooms": 2,
+    "area_m2": 68,
+    "price": 420000,
+    "condo_fee": 650,
+    "accepts_financing": true,
+    "available_slots": ["Tue 10:00", "Thu 15:00"]
+  },
+  {
+    "code": "AP0102",
+    "type": "apartment",
+    "neighborhood": "Riverside",
+    "bedrooms": 3,
+    "area_m2": 92,
+    "price": 610000,
+    "condo_fee": 820,
+    "accepts_financing": false,
+    "available_slots": ["Wed 11:00"]
+  },
+  {
+    "code": "HO0201",
+    "type": "house",
+    "neighborhood": "Oak Park",
+    "bedrooms": 4,
+    "area_m2": 210,
+    "price": 980000,
+    "condo_fee": null,
+    "accepts_financing": true,
+    "available_slots": ["Sat 09:00", "Sat 14:00"]
+  },
+  {
+    "code": "AP0103",
+    "type": "apartment",
+    "neighborhood": "Downtown",
+    "bedrooms": 1,
+    "area_m2": 45,
+    "price": 310000,
+    "condo_fee": 480,
+    "accepts_financing": null,
+    "available_slots": []
+  },
+  {
+    "code": "HO0202",
+    "type": "house",
+    "neighborhood": "Oak Park",
+    "bedrooms": 3,
+    "area_m2": 160,
+    "price": 750000,
+    "condo_fee": null,
+    "accepts_financing": true,
+    "available_slots": ["Fri 16:00"]
+  }
+]

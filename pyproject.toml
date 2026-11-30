@@ -1,0 +1,16 @@
+[project]
+name = "grounded-agent"
+version = "0.1.0"
+description = "An LLM customer-service agent that can't send a number it can't trace back to the database."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+live = ["anthropic"]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

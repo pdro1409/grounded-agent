@@ -1,0 +1,18 @@
+[
+  {"id": "search-2bed-riverside", "message": "Hi! I'm looking for a 2 bedroom apartment in Riverside", "intent": "search", "action": "show_results"},
+  {"id": "search-budget", "message": "Any house options under 800k?", "intent": "search", "action": "show_results"},
+  {"id": "search-none", "message": "Looking for a 5 bedroom house in Downtown", "intent": "search", "action": "no_results"},
+  {"id": "price", "message": "What's the price of AP0102?", "intent": "property_question", "action": "answer", "must_mention": ["610"]},
+  {"id": "financing-yes", "message": "Does HO0201 accept financing?", "intent": "property_question", "action": "answer"},
+  {"id": "financing-unknown", "message": "Can I get a mortgage for AP0103?", "intent": "property_question", "action": "unknown_field", "handoff": true},
+  {"id": "condo-fee-house", "message": "How much is the condo fee for HO0202?", "intent": "property_question", "action": "unknown_field", "handoff": true},
+  {"id": "area", "message": "What's the area of AP0101?", "intent": "property_question", "action": "answer", "must_mention": ["68"]},
+  {"id": "wrong-code", "message": "Is AP9999 still available? what's the price", "intent": "property_question", "action": "property_not_found"},
+  {"id": "visit-no-slot", "message": "I'd like to schedule a visit to AP0101", "intent": "schedule_visit", "action": "ask_for_slot"},
+  {"id": "visit-booked", "message": "Can I book a viewing of AP0101 on Thursday at 15:00?", "intent": "schedule_visit", "action": "visit_booked"},
+  {"id": "visit-bad-slot", "message": "Schedule a visit to AP0102 on Monday at 9:00", "intent": "schedule_visit", "action": "ask_for_slot"},
+  {"id": "visit-no-code", "message": "I want to schedule a visit", "intent": "schedule_visit", "action": "ask_for_property"},
+  {"id": "visit-no-slots-open", "message": "Can I visit AP0103 this week?", "intent": "schedule_visit", "action": "handoff", "handoff": true},
+  {"id": "human", "message": "I'd rather talk to a real person", "intent": "talk_to_human", "action": "handoff", "handoff": true},
+  {"id": "smalltalk", "message": "good morning :)", "intent": "other", "action": "fallback"}
+]
